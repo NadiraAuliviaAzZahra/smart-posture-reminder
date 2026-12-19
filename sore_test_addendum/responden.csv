@@ -1,0 +1,6 @@
+ID simulasi,Baseline tegak (°),Baseline bongkok (°),Sampel tegak,Sudut aktual (°),Deviasi (°),Sensitivitas (°),Peringatan,Durasi total (menit),Durasi total (detik),Motor tegak,Motor saat peringatan,Status data
+SIM-01,-14.59,-13.62,4,-5.4,9.19,10,18,1.4,84.0,OFF,ON,Simulasi
+SIM-02,-16.25,-14.8,5,-7.8,8.45,10,12,0.9,54.0,OFF,ON,Simulasi
+SIM-03,-12.8,-11.25,4,-6.5,6.300000000000001,10,15,1.1,66.0,OFF,ON,Simulasi
+SIM-04,-18.4,-16.75,6,-9.1,9.299999999999999,10,9,0.6,36.0,OFF,ON,Simulasi
+SIM-05,-15.7,-14.2,3,-4.8,10.899999999999999,10,20,1.6,96.0,OFF,ON,Simulasi

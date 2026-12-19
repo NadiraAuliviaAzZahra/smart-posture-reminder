@@ -1,0 +1,12 @@
+Fungsi,Indikator,Bukti / status
+Kalibrasi tegak,Baseline tersimpan,Nilai ditampilkan; cek log
+Kalibrasi bongkok,Baseline tersimpan,Nilai ditampilkan; cek log
+Deteksi postur,Status tegak/bongkok,Terlihat menurut transkripsi sebelumnya; akurasi belum diuji
+Motor getar,ON/OFF,Status dilaporkan; getaran fisik belum diverifikasi
+Dashboard,"Sudut, status, durasi, peringatan",Ditampilkan menurut transkripsi sebelumnya
+Bluetooth,Terhubung / putus / sambung ulang,Dilaporkan sebelumnya; cek log
+Start / Stop,Status ON/OFF,Dilaporkan sebelumnya; cek log
+Reset laporan,Peringatan dan durasi kembali nol,Perlu verifikasi log
+Reset training,Baseline direset,Belum terverifikasi
+Waktu respons,Waktu dari deteksi hingga getaran,Belum diukur
+Akurasi klasifikasi,Bandingkan postur aktual dan prediksi,Belum diukur

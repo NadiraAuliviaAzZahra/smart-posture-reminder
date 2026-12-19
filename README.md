@@ -2,9 +2,11 @@
 
 Proyek **SORE (Smart Posture Reminder)** dikembangkan untuk memantau perubahan kemiringan tubuh bagian atas dan memberikan peringatan getar berdasarkan sudut postur. Perangkat menggunakan **ESP32**, **MPU6050**, motor getar melalui driver, serta dashboard lokal yang dapat diakses melalui Wi-Fi dan kontrol Bluetooth Serial.
 
-> **Status:** Kode firmware telah disusun dan diperiksa sintaks C++ secara statis. Kompilasi untuk board ESP32, pengujian langsung, kalibrasi menggunakan alat pembanding, dan validasi kinerja **belum dikonfirmasi**. Jangan menganggap angka target di bawah sebagai hasil eksperimen.
+> **Status PSB II — 19 Desember 2026:** Prototipe SORE dan antarmuka monitoring telah didokumentasikan dalam laporan progres kelompok. BM400, BM500, dan manuskrip jurnal sedang difinalisasi. Kesesuaian firmware dalam repositori dengan firmware terakhir pada prototipe masih perlu dikonfirmasi. Target pengujian bukan hasil eksperimen.
 
-## Fitur firmware
+## Fitur firmware dalam repositori
+
+Deskripsi berikut mengacu pada kode dalam repositori saat ini, bukan klaim bahwa seluruh fitur telah tervalidasi pada prototipe.
 
 - Menghitung estimasi sudut pitch (Y) dan roll (X) dari data **akselerometer** MPU6050.
 - Menyimpan baseline posisi **tegak** dan **bongkok** melalui proses training manual.
@@ -13,7 +15,7 @@ Proyek **SORE (Smart Posture Reminder)** dikembangkan untuk memantau perubahan k
 - Menampilkan dashboard Wi-Fi dengan status, sudut, baseline, jumlah peringatan sejak reset, dan durasi postur menyimpang.
 - Menyediakan kontrol via Bluetooth Serial dan Serial Monitor; mematikan motor saat pembacaan MPU6050 gagal berulang kali.
 
-**Catatan:** Register giroskop juga dibaca tetapi *belum* digunakan untuk sensor fusion/filter komplementer. Perhitungan sudut saat ini berbasis akselerometer; ini perlu ditulis jujur pada slide metode.
+**Catatan:** Register giroskop juga dibaca tetapi *belum* digunakan untuk sensor fusion/filter komplementer. Perhitungan sudut saat ini berbasis akselerometer; estimasi sudut dapat dipengaruhi gerakan dinamis.
 
 ## Komponen dan koneksi
 
@@ -86,18 +88,22 @@ smart-posture-reminder/
 
 ## Progres dan batasan
 
-**Tersedia dalam repositori:** kode firmware, rancangan dokumentasi hardware, prosedur pengujian, template data kosong, dan skrip analisis. **Belum tersedia:** bukti hasil kalibrasi, data pengujian aktual, verifikasi board, pengujian klinis, atau klaim pencegahan kelainan tulang belakang. Dokumentasi progres dan bukti pengujian perlu ditambahkan sesuai yang benar-benar dilakukan kelompok.
+**Tersedia:** firmware, dokumentasi hardware, prosedur kalibrasi, panduan dashboard, visual desain, transkripsi pengamatan, data simulasi terpisah, template pengukuran kosong dan skrip analisis. Foto pengguna dan screenshot ditahan sampai izin publikasi dan pemeriksaan privasi selesai. Belum ada data pengukuran aktual terverifikasi dalam paket ini. SORE adalah prototipe edukasi, bukan alat diagnosis medis.
 
 ## Tim
 
-- Muharrahmi
-- Nadira Aulivia Az-Zahra
-- Nahdia Shofi Rahayu
+Kelompok 11 — Perancangan Sistem Biomedis II.
 
-Pembimbing: Nurul Maulidiyah, S.Si., M.Sc.  
-Mata kuliah: Perancangan Sistem Biomedis II.
+## Dokumen dan publikasi
 
-## Publikasi yang direncanakan
+| Dokumen | Status |
+|---|---|
+| BM400 — Implementasi | Dalam finalisasi |
+| BM500 — Pengujian | Dalam finalisasi |
+| Manuskrip jurnal | Dalam penyusunan dan revisi |
+
+Dokumen akhir dikumpulkan melalui mekanisme pengumpulan PSB II. Logbook bertanda tangan tidak dipublikasikan di repositori.
+
 
 Judul sementara: *Design and Performance Evaluation of an MPU6050–ESP32 Wearable Posture Reminder*.  
 Target jurnal: [Electrician: Jurnal Rekayasa dan Teknologi Elektro](https://electrician.unila.ac.id/index.php/ojs/).  

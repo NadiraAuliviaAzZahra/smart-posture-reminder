@@ -1,0 +1,9 @@
+SIMULASI — bukan hasil eksperimen aktual
+Jumlah baris: 5
+sampel_tegak: rata-rata=4.400; min=3.000; maks=6.000
+selisih_baseline_deg: rata-rata=1.424; min=0.970; maks=1.650
+selisih_sudut_deg: rata-rata=8.828; min=6.300; maks=10.900
+peringatan: rata-rata=14.800; min=9.000; maks=20.000
+  total=74
+durasi_detik: rata-rata=67.200; min=36.000; maks=96.000
+  total=336

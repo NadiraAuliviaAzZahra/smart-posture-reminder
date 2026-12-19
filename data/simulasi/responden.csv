@@ -1,0 +1,6 @@
+id,baseline_tegak_deg,baseline_bongkok_deg,sampel_tegak,sensitivitas_deg,selisih_baseline_deg,sudut_aktual_deg,selisih_sudut_deg,peringatan,durasi_detik,status_data
+A,-14.59,-13.62,4,10,0.97,-5.40,9.19,18,84,simulasi
+I,-16.25,-14.80,5,10,1.45,-7.80,8.45,12,54,simulasi
+M,-12.80,-11.25,4,10,1.55,-6.50,6.30,15,66,simulasi
+R,-18.40,-16.75,6,10,1.65,-9.10,9.30,9,36,simulasi
+F,-15.70,-14.20,3,10,1.50,-4.80,10.90,20,96,simulasi

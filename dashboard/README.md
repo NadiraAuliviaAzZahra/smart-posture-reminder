@@ -1,10 +1,13 @@
-# Dashboard web
+# Dashboard SORE
 
-Dashboard HTML, CSS, dan JavaScript saat ini **tertanam langsung di firmware** pada variabel `DASHBOARD_HTML` (PROGMEM), bukan sebuah aplikasi terpisah.
+Web Dashboard berbasis HTML, CSS dan JavaScript tertanam dalam firmware ESP32; tidak membutuhkan hosting eksternal. Serial Bluetooth Terminal menggunakan Bluetooth Classic SPP.
 
-- Wi-Fi (Access Point ESP32): `SORE-Monitor`
-- URL: `http://192.168.4.1`
-- Endpoint status: `/status`
-- Kendali lokal: `/train-tegak`, `/train-bongkok`, `/start`, `/off`, `/reset-report`, `/reset-training`
+- [Panduan Web Dashboard](web_dashboard.md)
+- [Panduan Bluetooth](bluetooth_terminal.md)
+- [Dokumentasi API](api.md)
+- [Catatan pengamatan](catatan_pengamatan.md)
 
-Pembaruan tampilan dilakukan dengan polling setiap 3 detik. Tidak perlu hosting eksternal untuk mengakses dashboard dari perangkat yang terhubung ke Access Point ESP32. **Ganti password AP sebelum penggunaan.**
+
+Gambar berasal dari draf BM500 bagian 2.3.2 (Gambar 2.3.3). Tampilan versi pengujian dapat berbeda dari firmware repositori saat ini.
+
+**Status paket final:** foto pengguna dan screenshot asli tidak disertakan sementara menunggu izin publikasi dan pemeriksaan privasi. Referensi sumber tetap dicatat.

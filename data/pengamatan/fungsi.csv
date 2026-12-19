@@ -1,0 +1,9 @@
+no,aspek,hasil,status
+1,Akses Web Dashboard,Halaman monitoring pada 192.168.4.1 ditampilkan.,Teramati
+2,Koneksi Bluetooth,Log terminal tersedia; terdapat pesan Connection lost.,"Teramati, koneksi terputus"
+3,Kalibrasi,Nilai baseline tegak dan bongkok tercatat pada terminal.,Teramati
+4,Pemantauan postur,Sudut dan status postur ditampilkan.,Teramati
+5,Pencatatan peringatan,Jumlah peringatan dan durasi ditampilkan.,Teramati
+6,Status motor getar,Log menunjukkan perubahan OFF–ON–OFF.,Teramati pada log
+7,"Kontrol mulai, berhenti, reset",Perintah tersedia; hasil uji terpisah belum terdokumentasi.,Belum terverifikasi
+8,Latensi dan usability,Belum tersedia pengukuran latensi atau kuesioner SUS.,Belum diukur

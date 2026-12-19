@@ -1,0 +1,4 @@
+komponen,sinyal,pin_esp32,keterangan
+MPU6050,SDA,GPIO21,I2C alamat 0x68
+MPU6050,SCL,GPIO22,I2C alamat 0x68
+Motor getar,Kendali,GPIO25,Sinyal kendali driver bukan suplai motor

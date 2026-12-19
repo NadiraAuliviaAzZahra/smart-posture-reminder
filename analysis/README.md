@@ -1,14 +1,10 @@
-# Analisis kalibrasi
+# Analisis SORE
 
-Gunakan Python 3 standar (tidak membutuhkan paket tambahan).
-
-1. Isi `data/template_kalibrasi.csv` dengan data pengukuran **aktual** atau simpan sebagai file baru, misalnya `data/hasil_kalibrasi.csv`.
-2. Jalankan dari folder utama repositori:
+Python 3, pustaka standar saja. Jalankan dari root repositori:
 
 ```bash
-python analysis/analisis_kalibrasi.py data/hasil_kalibrasi.csv
+python analysis/analisis_simulasi.py
+python analysis/analisis_kalibrasi.py data/template_kalibrasi.csv
 ```
 
-Skrip menghitung MAE, RMSE, standar deviasi sampel error, serta galat absolut maksimum untuk masing-masing sumbu. Skrip menolak CSV tanpa pengukuran dan tidak mengisi data palsu. Hasil muncul di terminal; grafik dapat dibuat setelah data nyata tersedia.
-
-Pengujian respons motor dan stabilitas delapan jam memerlukan dokumentasi hasil terpisah.
+Program simulasi hanya membaca data berlabel simulasi. Program kalibrasi asli dipertahankan dan menghitung MAE, RMSE, SD galat, serta galat maksimum per sumbu menggunakan referensi independen. Perintah kedua akan menolak template kosong sampai diisi hasil aktual. Target pada program asli bukan bukti ketercapaian. Tidak ada analisis inferensial atau klaim efektivitas klinis.

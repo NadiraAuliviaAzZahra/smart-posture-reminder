@@ -22,3 +22,13 @@ Perubahan dibanding kode awal:
 - Dashboard menampilkan nilai dua sumbu.
 
 **Belum diverifikasi:** kompilasi Arduino sebenarnya, stabilitas, akurasi, maupun ketepatan waktu motor pada perangkat fisik.
+
+## Status verifikasi PSB II
+
+Kode dalam folder ini dipertahankan dari repositori 30 Oktober 2026. Belum dikonfirmasi sebagai firmware terakhir pada prototipe.
+
+- Kode repositori: deviasi maksimum pitch/roll terhadap baseline tegak >15° selama 3 detik; pemulihan ≤8°.
+- Progress Report: deteksi berdasarkan sudut Y dengan kondisi dT >15° atau dB < dT.
+- Kedua algoritma tidak ekuivalen. Konfirmasi versi yang diuji sebelum finalisasi laporan dan repositori.
+- Password AP adalah placeholder konfigurasi, bukan sandi perangkat yang telah diverifikasi.
+- Kompilasi dan pengujian fisik belum dilakukan dalam pemeriksaan ini.

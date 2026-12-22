@@ -1,0 +1,4 @@
+kondisi,U1_W,U2_W,U3_W,U4_W,U5_W,rata_rata_W,SD_sampel_W,status
+idle,1.20,1.22,1.19,1.21,1.20,1.204,0.0114,transkripsi_BM500_belum_diverifikasi
+monitoring,1.45,1.47,1.46,1.48,1.44,1.460,0.0158,transkripsi_BM500_belum_diverifikasi
+peringatan,1.85,1.89,1.87,1.91,1.88,1.880,0.0224,transkripsi_BM500_belum_diverifikasi

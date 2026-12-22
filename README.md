@@ -2,7 +2,17 @@
 
 Proyek **SORE (Smart Posture Reminder)** dikembangkan untuk memantau perubahan kemiringan tubuh bagian atas dan memberikan peringatan getar berdasarkan sudut postur. Perangkat menggunakan **ESP32**, **MPU6050**, motor getar melalui driver, serta dashboard lokal yang dapat diakses melalui Wi-Fi dan kontrol Bluetooth Serial.
 
-> **Status PSB II — 19 Desember 2026:** Prototipe SORE dan antarmuka monitoring telah didokumentasikan dalam laporan progres kelompok. BM400, BM500, dan manuskrip jurnal sedang difinalisasi. Kesesuaian firmware dalam repositori dengan firmware terakhir pada prototipe masih perlu dikonfirmasi. Target pengujian bukan hasil eksperimen.
+> **Status PSB II — 22 Desember 2026:** BM400, BM500 dan manuskrip jurnal selesai menurut konfirmasi tim. File manuskrip menyusul. Validasi fisik perangkat tetap terbatas.
+
+## Dokumentasi akhir PSB II — 22 Desember 2026
+
+Lihat [dokumentasi final, gambar asli dan ringkasan pengujian](documentation/FINAL_PSB_II.md), [data daya BM500](data/pengamatan/daya_bm500.csv), serta [addendum pengujian](sore_test_addendum/README.md). BM400 dan BM500 selesai sebagai dokumen laporan terpisah; status validasi fisik tetap terbatas.
+
+## Tampilan antarmuka
+
+![Web Dashboard](documentation/antarmuka/dashboard_monitoring.webp)
+
+[Lihat kontrol dashboard dan terminal Bluetooth](documentation/FINAL_PSB_II.md#dokumentasi-antarmuka-aktual).
 
 ## Fitur firmware dalam repositori
 
@@ -88,19 +98,30 @@ smart-posture-reminder/
 
 ## Progres dan batasan
 
-**Tersedia:** firmware, dokumentasi hardware, prosedur kalibrasi, panduan dashboard, visual desain, transkripsi pengamatan, data simulasi terpisah, template pengukuran kosong dan skrip analisis. Foto pengguna dan screenshot ditahan sampai izin publikasi dan pemeriksaan privasi selesai. Belum ada data pengukuran aktual terverifikasi dalam paket ini. SORE adalah prototipe edukasi, bukan alat diagnosis medis.
+**Tersedia:** firmware, dokumentasi hardware, prosedur kalibrasi, panduan dashboard, visual desain, transkripsi pengamatan, data simulasi terpisah, template pengukuran kosong dan skrip analisis. Tiga screenshot antarmuka terbaru disertakan; foto pengguna lainnya tetap terpisah untuk pemeriksaan izin publikasi. Belum ada data pengukuran aktual terverifikasi dalam paket ini. SORE adalah prototipe edukasi, bukan alat diagnosis medis.
 
 ## Tim
 
 Kelompok 11 — Perancangan Sistem Biomedis II.
 
+Program Studi Teknik Biomedis, Institut Teknologi Sumatera (ITERA).
+
+| Nama | NIM | Peran |
+|---|---|---|
+| Muharrahmi | 123430058 | Ketua kelompok |
+| Nadira Aulivia Az-Zahra | 123430071 | Anggota |
+| Nahdia Shofi Rahayu | 123430100 | Anggota |
+
+Dosen pembimbing: Nurul Maulidiyah, S.Si., M.Sc.
+
 ## Dokumen dan publikasi
 
 | Dokumen | Status |
 |---|---|
-| BM400 — Implementasi | Dalam finalisasi |
-| BM500 — Pengujian | Dalam finalisasi |
-| Manuskrip jurnal | Dalam penyusunan dan revisi |
+| BM400 — Implementasi | Selesai |
+| BM500 — Pengujian | Selesai |
+| Manuskrip jurnal Electrician | Selesai menurut konfirmasi tim; file menyusul |
+| Dokumentasi GitHub | Finalisasi |
 
 Dokumen akhir dikumpulkan melalui mekanisme pengumpulan PSB II. Logbook bertanda tangan tidak dipublikasikan di repositori.
 

@@ -109,8 +109,8 @@ Dosen pembimbing: Nurul Maulidiyah, S.Si., M.Sc.
 |---|---|
 | BM400 — Implementasi | Selesai |
 | BM500 — Pengujian | Selesai |
-| Manuskrip jurnal Electrician | Selesai menurut konfirmasi tim; file menyusul |
-| Dokumentasi GitHub | Finalisasi |
+| Manuskrip jurnal Electrician | Selesai |
+| Dokumentasi GitHub | Tersedia |
 
 ## Referensi
 

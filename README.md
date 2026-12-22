@@ -2,17 +2,72 @@
 
 Proyek **SORE (Smart Posture Reminder)** dikembangkan untuk memantau perubahan kemiringan tubuh bagian atas dan memberikan peringatan getar berdasarkan sudut postur. Perangkat menggunakan **ESP32**, **MPU6050**, motor getar melalui driver, serta dashboard lokal yang dapat diakses melalui Wi-Fi dan kontrol Bluetooth Serial.
 
-> **Status PSB II — 22 Desember 2026:** BM400, BM500 dan manuskrip jurnal selesai menurut konfirmasi tim. File manuskrip menyusul. Validasi fisik perangkat tetap terbatas.
+> **Status PSB II — 22 Desember 2026:** BM400, BM500 dan manuskrip jurnal selesai. SORE berada pada tahap prototipe.
+
+## Tim
+
+Kelompok 11 — Perancangan Sistem Biomedis II.
+
+Program Studi Teknik Biomedis, Institut Teknologi Sumatera (ITERA).
+
+| Nama | NIM | Peran |
+|---|---|---|
+| Muharrahmi | 123430058 | Ketua kelompok |
+| Nadira Aulivia Az-Zahra | 123430071 | Anggota |
+| Nahdia Shofi Rahayu | 123430100 | Anggota |
+
+Dosen pembimbing: Nurul Maulidiyah, S.Si., M.Sc.
 
 ## Dokumentasi akhir PSB II — 22 Desember 2026
 
 Lihat [dokumentasi final, gambar asli dan ringkasan pengujian](documentation/FINAL_PSB_II.md), [data daya BM500](data/pengamatan/daya_bm500.csv), serta [addendum pengujian](sore_test_addendum/README.md). BM400 dan BM500 selesai sebagai dokumen laporan terpisah; status validasi fisik tetap terbatas.
 
-## Tampilan antarmuka
+## Tampilan perangkat keras (hardware)
 
-![Web Dashboard](documentation/antarmuka/dashboard_monitoring.webp)
+### Desain wearable SORE
 
-[Lihat kontrol dashboard dan terminal Bluetooth](documentation/FINAL_PSB_II.md#dokumentasi-antarmuka-aktual).
+| Tampilan desain 1 | Tampilan desain 2 |
+|:---:|:---:|
+| <img src="documentation/desain/wearable_01.jpeg" width="300" alt="Desain wearable 1"> | <img src="documentation/desain/wearable_02.jpeg" width="300" alt="Desain wearable 2"> |
+
+Gambar desain wearable dari BM500, bukan foto rangkaian fisik terverifikasi.
+
+### Diagram blok dan rancangan rangkaian
+
+<img src="hardware/diagram_blok.png" width="650" alt="Diagram blok SORE">
+
+<img src="documentation/desain/wokwi_awal.jpeg" width="350" alt="Rancangan awal Wokwi">
+
+ESP32 membaca MPU6050 melalui I2C, mengolah orientasi, mengendalikan motor getar melalui driver, serta menyediakan komunikasi Wi-Fi dan Bluetooth. Skematik Wokwi merupakan rancangan awal, bukan skema as-built. Lihat [dokumentasi hardware](hardware/README.md) dan [desain 3D awal](documentation/desain/desain_3d_awal.jpeg).
+
+## Antarmuka pemantauan dan kontrol
+
+| Wi-Fi Web Dashboard | Serial Bluetooth Terminal |
+|:---:|:---:|
+| <img src="documentation/antarmuka/dashboard_monitoring.webp" width="280" alt="Dashboard Wi-Fi"> | <img src="documentation/antarmuka/bluetooth_belum_training.webp" width="280" alt="Terminal Bluetooth"> |
+
+| Aspek | Wi-Fi Web Dashboard | Bluetooth Serial |
+|---|---|---|
+| Akses | Browser, jaringan SORE-Monitor, 192.168.4.1 | Aplikasi terminal SPP, SORE-Bluetooth |
+| Tampilan | Kartu status dan tombol visual | Log teks dan perintah karakter |
+| Pemantauan | Sudut, baseline, status, durasi dan peringatan | Sudut, baseline, jarak, durasi, peringatan dan status |
+| Kalibrasi | Tombol simpan posisi tegak; firmware repositori juga menyediakan simpan bongkok | T untuk tegak, B untuk bongkok |
+| Kontrol | Tombol mulai, berhenti dan reset | S, O, R, L, D |
+| Kegunaan | Pemantauan visual sehari-hari | Kalibrasi manual dan pemeriksaan log teknis |
+
+### Kontrol melalui Wi-Fi
+
+<img src="documentation/antarmuka/dashboard_kontrol.webp" width="300" alt="Kontrol dashboard">
+
+### Kalibrasi melalui UI Bluetooth
+
+1. Hubungkan aplikasi Serial Bluetooth Terminal ke SORE-Bluetooth.
+2. Pasang perangkat secara stabil, posisikan tubuh tegak, lalu kirim `T` untuk menyimpan baseline tegak. Ulangi pada posisi stabil bila diperlukan.
+3. Posisikan tubuh membungkuk secara nyaman, lalu kirim `B` untuk menyimpan baseline bongkok.
+4. Kirim `D` untuk memeriksa data baseline, kemudian `S` untuk memulai pemantauan.
+5. Gunakan `O` untuk menghentikan sistem, `R` untuk mengulang training, dan `L` untuk mereset laporan.
+
+Screenshot terminal menunjukkan kondisi BELUM TRAINING sebelum kalibrasi. Screenshot dashboard menunjukkan sensitivitas 10°, berbeda dari firmware repositori (15°). Cuplikan berasal dari sesi yang belum dipastikan sama dan bukan uji perbandingan latensi atau keberhasilan kalibrasi fisik.
 
 ## Fitur firmware dalam repositori
 
@@ -93,26 +148,13 @@ smart-posture-reminder/
 │   └── analisis_kalibrasi.py
 ├── dashboard/
 ├── documentation/
+├── sore_test_addendum/
 └── manuscript/
 ```
 
-## Progres dan batasan
+## Dokumentasi dan batasan validasi
 
 **Tersedia:** firmware, dokumentasi hardware, prosedur kalibrasi, panduan dashboard, visual desain, transkripsi pengamatan, data simulasi terpisah, template pengukuran kosong dan skrip analisis. Tiga screenshot antarmuka terbaru disertakan; foto pengguna lainnya tetap terpisah untuk pemeriksaan izin publikasi. Belum ada data pengukuran aktual terverifikasi dalam paket ini. SORE adalah prototipe edukasi, bukan alat diagnosis medis.
-
-## Tim
-
-Kelompok 11 — Perancangan Sistem Biomedis II.
-
-Program Studi Teknik Biomedis, Institut Teknologi Sumatera (ITERA).
-
-| Nama | NIM | Peran |
-|---|---|---|
-| Muharrahmi | 123430058 | Ketua kelompok |
-| Nadira Aulivia Az-Zahra | 123430071 | Anggota |
-| Nahdia Shofi Rahayu | 123430100 | Anggota |
-
-Dosen pembimbing: Nurul Maulidiyah, S.Si., M.Sc.
 
 ## Dokumen dan publikasi
 
@@ -120,12 +162,11 @@ Dosen pembimbing: Nurul Maulidiyah, S.Si., M.Sc.
 |---|---|
 | BM400 — Implementasi | Selesai |
 | BM500 — Pengujian | Selesai |
-| Manuskrip jurnal Electrician | Selesai menurut konfirmasi tim; file menyusul |
-| Dokumentasi GitHub | Finalisasi |
+| Manuskrip jurnal Electrician | Selesai |
+| Dokumentasi GitHub | Tersedia |
 
 Dokumen akhir dikumpulkan melalui mekanisme pengumpulan PSB II. Logbook bertanda tangan tidak dipublikasikan di repositori.
 
 
-Judul sementara: *Design and Performance Evaluation of an MPU6050–ESP32 Wearable Posture Reminder*.  
 Target jurnal: [Electrician: Jurnal Rekayasa dan Teknologi Elektro](https://electrician.unila.ac.id/index.php/ojs/).  
 Seluruh klaim hasil harus didasarkan pada pengujian yang benar-benar telah dilaksanakan.

@@ -35,11 +35,11 @@ Dokumentasi komponen dan integrasi rangkaian ESP32, MPU6050, modul motor getar, 
 ### Prototipe wearable SORE
 
 <p align="center">
-  <img src="hardware/prototipe_wearable_crop.webp" width="300" alt="Prototipe wearable SORE pada manekin">
+  <img src="hardware/prototipe_wearable_clean.png" width="350" alt="Visualisasi wearable SORE">
 </p>
-<p align="center"><em>Prototipe wearable SORE pada manekin, tampak belakang.</em></p>
+<p align="center"><em>Visualisasi prototipe wearable SORE, tampak belakang.</em></p>
 
-Foto dokumentasi kelompok; bukan bukti akurasi sensor atau keberhasilan pengujian fungsional.
+Visualisasi produk disunting menggunakan AI berdasarkan foto asli; bukan bukti pengujian fungsional. [Lihat foto prototipe aktual](hardware/prototipe_wearable.webp).
 
 ### Desain wearable SORE
 

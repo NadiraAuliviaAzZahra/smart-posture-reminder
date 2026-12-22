@@ -26,15 +26,20 @@ Lihat [dokumentasi final, gambar asli dan ringkasan pengujian](documentation/FIN
 
 ### Foto perangkat keras aktual
 
-| Komponen elektronik | Integrasi rangkaian 1 |
-|:---:|:---:|
-| <img src="hardware/komponen_hardware.webp" width="400" alt="ESP32, MPU6050 dan modul motor getar"> | <img src="hardware/integrasi_hardware_01.webp" width="400" alt="Integrasi rangkaian"> |
+| Komponen elektronik | Integrasi rangkaian 1 | Integrasi rangkaian 2 |
+|:---:|:---:|:---:|
+| <img src="hardware/komponen_hardware.webp" width="260" alt="ESP32, MPU6050 dan modul motor getar"> | <img src="hardware/integrasi_hardware_01.webp" width="260" alt="Integrasi rangkaian"> | <img src="hardware/integrasi_hardware_02.webp" width="260" alt="Rangkaian breadboard"> |
 
-| Integrasi rangkaian 2 | Prototipe wearable pada manekin |
-|:---:|:---:|
-| <img src="hardware/integrasi_hardware_02.webp" width="400" alt="Rangkaian breadboard"> | <img src="hardware/prototipe_wearable.webp" width="260" alt="Wearable SORE"> |
+Dokumentasi komponen dan integrasi rangkaian ESP32, MPU6050, modul motor getar, kabel jumper, dan breadboard.
 
-Foto asli dokumentasi kelompok memperlihatkan ESP32, MPU6050, modul motor getar, kabel jumper, breadboard, dan wearable. Foto tidak membuktikan akurasi sensor atau keberhasilan pengujian fungsional.
+### Prototipe wearable SORE
+
+<p align="center">
+  <img src="hardware/prototipe_wearable_crop.webp" width="300" alt="Prototipe wearable SORE pada manekin">
+</p>
+<p align="center"><em>Prototipe wearable SORE pada manekin, tampak belakang.</em></p>
+
+Foto dokumentasi kelompok; bukan bukti akurasi sensor atau keberhasilan pengujian fungsional.
 
 ### Desain wearable SORE
 

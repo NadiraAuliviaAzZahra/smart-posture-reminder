@@ -24,6 +24,18 @@ Lihat [dokumentasi final, gambar asli dan ringkasan pengujian](documentation/FIN
 
 ## Tampilan perangkat keras (hardware)
 
+### Foto perangkat keras aktual
+
+| Komponen elektronik | Integrasi rangkaian 1 |
+|:---:|:---:|
+| <img src="hardware/komponen_hardware.webp" width="400" alt="ESP32, MPU6050 dan modul motor getar"> | <img src="hardware/integrasi_hardware_01.webp" width="400" alt="Integrasi rangkaian"> |
+
+| Integrasi rangkaian 2 | Prototipe wearable pada manekin |
+|:---:|:---:|
+| <img src="hardware/integrasi_hardware_02.webp" width="400" alt="Rangkaian breadboard"> | <img src="hardware/prototipe_wearable.webp" width="260" alt="Wearable SORE"> |
+
+Foto asli dokumentasi kelompok memperlihatkan ESP32, MPU6050, modul motor getar, kabel jumper, breadboard, dan wearable. Foto tidak membuktikan akurasi sensor atau keberhasilan pengujian fungsional.
+
 ### Desain wearable SORE
 
 | Tampilan desain 1 | Tampilan desain 2 |
@@ -131,6 +143,21 @@ Bluetooth Classic dipublikasikan dengan nama **SORE-Bluetooth**. Dashboard diper
 - Target rancangan: galat maksimum ≤ 2°, standar deviasi error < 0,5°, pengembalian ke nol ±1°, respons motor ≤ 500 ms setelah syarat 3 detik terpenuhi, dan operasi tanpa gangguan selama 8 jam.
 
 Target tersebut **belum dibuktikan** oleh kode atau dokumentasi ini. Lihat `calibration/prosedur_kalibrasi.md` dan `analysis/README.md` untuk prosedur dan analisis.
+
+## Ringkasan simulasi kalibrasi dan lima responden
+
+Data berikut merupakan **simulasi**, bukan pengukuran aktual lima orang. Baseline tegak dan bongkok merupakan contoh referensi kalibrasi pengguna, bukan hasil validasi akurasi sensor. Sensitivitas simulasi 10° berbeda dari firmware repositori (15°).
+
+| ID simulasi | Baseline tegak (°) | Baseline bongkok (°) | Sampel tegak | Peringatan | Durasi (s) |
+|---|---:|---:|---:|---:|---:|
+| A | -14.59 | -13.62 | 4 | 18 | 84 |
+| I | -16.25 | -14.80 | 5 | 12 | 54 |
+| M | -12.80 | -11.25 | 4 | 15 | 66 |
+| R | -18.40 | -16.75 | 6 | 9 | 36 |
+| F | -15.70 | -14.20 | 3 | 20 | 96 |
+| **Total** | — | — | — | **74** | **336** |
+
+Sumber: [dataset simulasi](data/simulasi/responden.csv), [addendum pengujian](sore_test_addendum/responden.csv), dan [prosedur kalibrasi](calibration/prosedur_kalibrasi.md). Data aktual perlu dicatat terpisah pada [template kalibrasi](data/template_kalibrasi.csv). Jumlah peringatan dan durasi simulasi tidak membuktikan kinerja perangkat.
 
 ## Struktur repositori
 
